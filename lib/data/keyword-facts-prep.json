@@ -1,0 +1,170 @@
+{
+  "beam rebar arrangement": [
+    "beam bars stacked so the effective depth is an inch short",
+    "stirrup spacing tight at the ends and wider at midspan, the way the detail shows",
+    "clear cover on the bottom and sides so the bars are not in the form",
+    "laps and hooks located where the engineer allowed them"
+  ],
+  "column rebar arrangement": [
+    "column cages that will not pass through the beam bars above",
+    "tie spacing and seismic or wind hooks",
+    "the cage centered in the column, not drifting to one face",
+    "dowels from the footing aligned with the vertical bars"
+  ],
+  "concrete floor rebar layout": [
+    "floor steel laid on the ground and pulled up with a rake during the pour",
+    "chairs or bolsters at a spacing that holds the mat at the right height",
+    "laps staggered and tied",
+    "openings and re-entrant corners with the extra bars the plan calls for"
+  ],
+  "concrete footing rebar placement": [
+    "footing bars lying in the dirt instead of on chairs in the lower third",
+    "continuous bars through corners with the right hooks",
+    "cover so the steel is not against the soil",
+    "dowels for the wall sticking up at the spacing the wall crew needs"
+  ],
+  "concrete pad rebar placement": [
+    "a single bar tossed in a pad that needed a mat",
+    "steel at mid-depth for a ground-supported pad, or where the engineer put it",
+    "bars chaired before concrete, not hooked up after the pour starts",
+    "edge bars with cover so they do not ghost through the side"
+  ],
+  "concrete rebar placement": [
+    "rebar placed by eye with no cover measurement",
+    "grade, size, and spacing matching the drawing, not whatever was on the truck",
+    "ties tight enough that the pour does not float the steel",
+    "inspection before concrete when the county requires it"
+  ],
+  "concrete saw cutting companies": [
+    "saw cuts that miss the joint window and cut a slab that has already cracked elsewhere",
+    "early-entry saw versus a conventional saw, picked for the slab",
+    "depth about one quarter of the thickness",
+    "layout marked from the plan so cuts do not wander through a visible field"
+  ],
+  "footer rebar placement": [
+    "footer steel with no chairs, so it ends up at the bottom of the mud",
+    "longitudinal bars continuous and laps at the specified length",
+    "transverse bars or stirrups if the footer is a grade beam",
+    "the cage secured so workers walking the trench do not kick it over"
+  ],
+  "footing rebar placement": [
+    "two bars in a footer that the plan shows as a mat or a cage",
+    "clearance from the sides of a narrow trench",
+    "corner bars that are not just butted",
+    "photos of the steel before the pour, because nobody can see it after"
+  ],
+  "monolithic slab rebar placement": [
+    "edge bars in the turned-down footing sitting too low or too high to work",
+    "slab mesh or bars lapped into the edge steel",
+    "chairs that survive foot traffic during the pour",
+    "dowels or bent bars at the edge matching the detail, not a field invention"
+  ],
+  "nudura icf rebar placement": [
+    "Nudura webs used as a guess instead of the rebar schedule",
+    "horizontal bars in the right web slot and vertical bars tied to them",
+    "laps, corners, and opening bars per the ICF detail",
+    "cover created by the form, checked so bars are not against the foam"
+  ],
+  "nudura rebar placement": [
+    "rebar dropped in after the wall is stacked and no longer fits the lap",
+    "bar size and course spacing from the engineering, not the default web",
+    "bracing and alignment checked while the steel is still reachable",
+    "a pre-pour look inside the forms before concrete fills them"
+  ],
+  "penhall saw cutting": [
+    "people searching a national saw-cutting name when they need a local cut",
+    "Hooper & Sons cuts joints, openings, and demo lines; we are not Penhall",
+    "the cut depth, the slurry plan, and whether you need a joint or a demolition cut",
+    "layout and protection of the slab you intend to keep"
+  ],
+  "placement of rebar in concrete slab": [
+    "steel in the bottom of a slab-on-grade where temperature steel belongs higher",
+    "support spacing so the mat does not sag between chairs",
+    "welded wire versus rebar, and not substituting one without asking",
+    "edge cover so the steel does not land in the joint"
+  ],
+  "placing reinforcing bars": [
+    "bars placed after the forms are full of congestion and nothing fits",
+    "a sequence: footing steel, then wall dowels, then the mat",
+    "tie wire ends turned so they do not sit in the cover zone",
+    "the inspector's hold point respected"
+  ],
+  "proper rebar placement": [
+    "proper placement described as 'plenty of steel' with no measurements",
+    "cover, lap, and spacing you can check with a tape",
+    "the right layer when there is top and bottom steel",
+    "contamination: mud, oil, and loose rust scale that thick"
+  ],
+  "rebar arrangement in slab": [
+    "a mat with bars spaced by memory",
+    "main steel in the short direction when the detail says so",
+    "extra bars at re-entrant corners that always crack",
+    "the mat tied at enough intersections that it acts as one mat"
+  ],
+  "rebar layout for block wall": [
+    "vertical bars missed in cells that then get mortared shut",
+    "bond beam steel continuous with the right laps",
+    "cleanouts so you can see the bar hitting the dowel",
+    "bar position in the cell, not stuck to one face"
+  ],
+  "rebar layout for concrete slab": [
+    "layout started from a random edge so the spacing drifts",
+    "chairs selected for the slab thickness",
+    "laps not stacked on top of each other in one line",
+    "a marked layout the crew can follow once the concrete is coming"
+  ],
+  "rebar layout for footings": [
+    "footing layouts with bars too short at the corners",
+    "longitudinal steel supported every few feet",
+    "stepped footings with steel that follows the step",
+    "dowel projection length measured, not guessed"
+  ],
+  "rebar layout for slab": [
+    "slab steel running the wrong way relative to the span",
+    "openings boxed with bars, not just cut and left",
+    "support height checked in more than one spot",
+    "wire mesh lapped the right number of squares, or bar laps the right inches"
+  ],
+  "rebar placement in concrete steps": [
+    "step steel that ends before the nosing and lets the nose snap off",
+    "nosing bars and dowels back into the landing or the wall",
+    "cover under a broom or exposed nosing",
+    "risers formed after the steel is tied so the bars are not bent out of place"
+  ],
+  "rebar placement in concrete wall": [
+    "wall curtains with no spreaders so the mats collapse together",
+    "vertical and horizontal spacing from the drawing",
+    "bar splices staggered",
+    "clear cover to the form face, especially on exposed walls"
+  ],
+  "rebar placement in footing": [
+    "steel dropped in a wet footing trench and called good",
+    "bars on chairs or dobies so they stay up in the concrete",
+    "the intersection at corners detailed",
+    "enough tie wire that the chute does not wash the cage aside"
+  ],
+  "rebar placement in slab": [
+    "hooking the mesh up with the rake and calling that placement",
+    "chairs or bolsters under the steel before the pour starts",
+    "a mat that stays at the specified height at mid-bay, not only at the edge",
+    "someone watching the steel during placement so it does not get walked down"
+  ],
+  "rebar placement in stem walls": [
+    "stem wall bars with no splice to the footing dowels",
+    "vertical steel on the tension face the detail intended",
+    "horizontal bars at the bond course or the top of the stem",
+    "anchor bolts coordinated so they are not drilled through a bar later"
+  ],
+  "retaining wall rebar placement": [
+    "retaining-wall steel placed in the middle when the soil face needs the tension steel",
+    "vertical bars, heel bars, and toe bars from the structural detail",
+    "drainage materials not used as a substitute for steel",
+    "cover on the soil side and the exposed side both checked"
+  ],
+  "wire mesh placement in concrete": [
+    "mesh delivered in a roll and left at the bottom of the slab",
+    "sheets lapped and tied, then chaired or pulled to mid-depth with a method that actually works",
+    "mesh stopped at joints instead of running through a control joint you want to crack",
+    "a thickness and chair height that fit a 4-inch slab without the mesh in the dirt"
+  ]
+}

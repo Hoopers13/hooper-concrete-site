@@ -1,0 +1,128 @@
+{
+  "commercial cement flooring": [
+    "polished or troweled floors that dust because the surface was opened too early",
+    "the difference between a burnished finish and a floor hardener",
+    "hot-weather finishing so the surface does not craze under retail traffic",
+    "joint filler timing after the slab has shrunk"
+  ],
+  "commercial concrete floor contractors": [
+    "floors bid by painters or general laborers instead of flatwork crews",
+    "FF/FL flatness numbers the tenant actually specified",
+    "laser screed versus hand screed on large bays",
+    "construction joints that land under racking aisles"
+  ],
+  "commercial concrete flooring contractors": [
+    "a pretty finish over a slab that was never designed for forklift loads",
+    "sealer type versus the chemicals used in the building",
+    "moisture testing before any coating goes down",
+    "edge details at docks, trenches, and floor drains"
+  ],
+  "industrial concrete flooring": [
+    "slab thickness copied from an office spec onto a warehouse",
+    "dowel baskets and load transfer at aisle joints",
+    "abrasion from hard-wheel traffic",
+    "armored joints at the busiest forklift lanes"
+  ],
+  "commercial cement services": [
+    "a contractor who pours but will not own forming, pumping, or cleanup",
+    "which trade supplies the pump, the cure, and the testing lab",
+    "coordination with the GC's pour schedule",
+    "washout, staging, and a documented cure"
+  ],
+  "commercial cement slab": [
+    "slabs poured on loose fill that was never proof-rolled",
+    "vapor barrier laps and penetrations under the slab",
+    "same-day pour size versus cold joints",
+    "thickness and reinforcement matched to the column loads"
+  ],
+  "commercial concrete slab cost": [
+    "a per-square-foot number that ignores demolition, haul-off, and base rock",
+    "pump, permit, and testing fees sitting outside the unit price",
+    "how soil correction changes the budget before concrete is even ordered",
+    "joint layout and dowels that cheap unit prices omit"
+  ],
+  "commercial slab": [
+    "a slab-on-grade detail used where the geotech called for a structural slab",
+    "subgrade compaction reports the inspector will ask for",
+    "control joints cut the next morning, not days later",
+    "embedments and block-outs set before the pour, not after"
+  ],
+  "commercial concrete construction companies": [
+    "a company that brokers the pour and never has a crew on site",
+    "license class, insurance limits, and who signs the warranty",
+    "whether they can stay on a commercial schedule when weather slips a day",
+    "as-built joint maps and concrete tickets handed to the GC"
+  ],
+  "commercial concrete curbing": [
+    "curb that ponds because the gutter slope was never shot",
+    "dowels tying new curb into existing pavement",
+    "expansion joints where driveways meet the curb",
+    "form height and stringline checked before the mix arrives"
+  ],
+  "commercial concrete cutting": [
+    "a cut that wanders off the joint and spalls the edge",
+    "flat-saw versus wall-saw versus core drill, and which one the opening needs",
+    "slurry control so the cut water does not enter drains or tenant space",
+    "depth of cut that reaches the joint without cutting the reinforcement you meant to keep"
+  ],
+  "commercial concrete forming": [
+    "forms that blow out because they were braced for a shorter wall",
+    "form release, ties, and snap-tie patching in the scope",
+    "pour rate and vibration so the face is not honeycombed",
+    "dimensions checked against the plan before concrete is ordered"
+  ],
+  "commercial foundation contractors": [
+    "foundations laid out from a faded site plan instead of survey stakes",
+    "footer width and steel sized to the wall load, not a stock detail",
+    "dewatering and rain delays on open footings",
+    "anchor bolts and hold-downs placed while the concrete is plastic"
+  ],
+  "commercial concrete installation": [
+    "installation that starts pouring before the base is accepted",
+    "who owns layout, grades, and as-builts",
+    "access for trucks on a tight commercial site",
+    "finish, joints, and cure specified to the use of the slab"
+  ],
+  "commercial paving and concrete": [
+    "asphalt crews asked to pour concrete, or concrete crews asked to pave",
+    "pavement section thickness for truck traffic versus car parking",
+    "drainage to inlets so the lot does not hold water",
+    "joints and dowels where concrete paving meets a building slab"
+  ],
+  "commercial concrete pouring": [
+    "pours that start too late and finish in the heat of the day",
+    "truck spacing so the leading edge stays alive",
+    "standby vibrators, spare screed, and a backup pump plan",
+    "cold-joint locations agreed before the first truck, not during the pour"
+  ],
+  "commercial concrete prices": [
+    "a statewide average that has nothing to do with your soil, access, or finish",
+    "what is included: demo, base, steel, pump, cure, and joint seal",
+    "how PSI, thickness, and fiber change the material cost",
+    "a written allowance for unsuitable soils instead of an open-ended extra"
+  ],
+  "commercial concrete stairs": [
+    "risers that vary enough to fail inspection or trip a visitor",
+    "nosing, handrail embeds, and landings in the form layout",
+    "non-slip finish on treads that still looks intentional",
+    "reinforcement and dowels tying the stair into the landing"
+  ],
+  "commercial paving slabs": [
+    "thin paving slabs under dumpster or truck pads",
+    "thickened edges and dowels at the apron",
+    "slope to the drain instead of toward the building",
+    "joint spacing that keeps random cracks out of the wheel path"
+  ],
+  "industrial concrete company": [
+    "a residential crew scaled up to an industrial pad",
+    "load data from the owner: racking, tanks, or process equipment",
+    "joint armor, floor flatness, and a curing plan the facility manager can read",
+    "shutdown windows so production is not guessing when they can roll back in"
+  ],
+  "industrial concrete construction": [
+    "structural details treated like a driveway",
+    "embed plates, pits, and trenches coordinated with other trades",
+    "mass pours and temperature control on thick sections",
+    "testing: slump, air if specified, and cylinders broken on the schedule the spec requires"
+  ]
+}

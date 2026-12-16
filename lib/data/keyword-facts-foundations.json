@@ -1,0 +1,212 @@
+{
+  "building slab cost": [
+    "a slab price quoted before anyone checks the fill, the demo, or the haul-off",
+    "turned-down edges versus a separate footer, which changes yards of concrete",
+    "permit, termite treatment, and moisture barrier sitting outside the concrete number",
+    "thickness stepped up under bearing walls instead of a uniform bargain slab"
+  ],
+  "cement footers": [
+    "footers poured in standing water or loose sand",
+    "width and depth taken from a neighbor's house instead of your loads",
+    "steel lapped and chaired so it stays in the bottom third where it works",
+    "the footer keyed or doweled into the slab or stem wall"
+  ],
+  "cement piers": [
+    "piers that are too short to reach firm material",
+    "bell diameter and steel called out, not just a hole in the ground",
+    "water in the pier hole before the pour",
+    "the pier cap elevation matching the beam it is supposed to carry"
+  ],
+  "cinder block retaining wall": [
+    "a garden-wall detail used to hold back real soil",
+    "drainage rock and a perforated pipe behind the wall",
+    "geogrid or deadmen when the height needs them",
+    "vertical and horizontal steel grouted in the cells, not dry-stacked block"
+  ],
+  "cinder wall blocks": [
+    "block laid with no bond beam where the plan shows one",
+    "mortar joints, rebar position, and grout consolidated in lifts",
+    "control joints and flashing at the base",
+    "cells that stay clear so grout actually reaches the footing dowels"
+  ],
+  "cmu block retaining wall": [
+    "CMU retaining walls built like a fence with no engineer for the height",
+    "heel, toe, and drainage designed together",
+    "waterproofing on the soil side and weep paths that are not plugged with mortar",
+    "the top bond beam and cap that lock the vertical bars"
+  ],
+  "cmu block wall": [
+    "walls out of plumb because the first course was never leveled",
+    "lintels, tie beams, and jamb steel at openings",
+    "grout strength and cleanouts at the base of tall lifts",
+    "anchor bolts or straps for the structure landing on the wall"
+  ],
+  "concrete block 4x8x16": [
+    "4-inch block used where an 8-inch structural wall was required",
+    "whether the units are for a veneer, a planter, or a retaining wall",
+    "cap block, corners, and half units so the layout does not end in slivers",
+    "reinforcement limits inside a 4-inch cell"
+  ],
+  "concrete block retaining wall blocks": [
+    "interlocking landscape block sold as if it were an engineered wall",
+    "base course buried and leveled on compacted stone, not native sand",
+    "setback per course and grid length from the manufacturer chart for your height and slope",
+    "daylight for the drain so hydrostatic pressure does not push the wall"
+  ],
+  "concrete cost per sq ft": [
+    "a per-square-foot figure that assumes a clear, level yard and a 4-inch slab",
+    "demo, root removal, grading, and rock that dominate small jobs",
+    "fiber, rebar, pump, and sealer each moving the unit price",
+    "the square footage measured at the formed area, not the rough guess from a satellite photo"
+  ],
+  "concrete deck footings": [
+    "deck posts set in shallow cookies of concrete that heave or rot the wood",
+    "footing size for the tributary load and the local frost-free or code depth",
+    "post bases held above grade so the wood is not buried",
+    "piers lined up with the beam, not eyeballed from the house wall"
+  ],
+  "concrete footers foundation": [
+    "a continuous footer and a slab poured as two afterthoughts that never connect",
+    "stepped footers on a sloping lot",
+    "termite and moisture details where the footer meets the stem",
+    "steel continuous through steps and corners"
+  ],
+  "concrete footers": [
+    "footers formed too narrow once the trench sloughs in",
+    "bearing on organic soil or uncompacted fill",
+    "dowels left out for the wall that comes next",
+    "top of footer elevation set so the stem or slab lands where the plan says"
+  ],
+  "concrete piers": [
+    "augered holes that collapse in sugar sand before the pour",
+    "casing or a liner when the hole will not stand",
+    "reinforcing cage centered, not shoved against the soil",
+    "cutoff elevation so the grade beam is not packing steel shims later"
+  ],
+  "concrete retaining wall": [
+    "a wall poured plumb with no drainage and no heel",
+    "form ties, waterstop if it is also a planter or pool wall, and a finish on the visible face",
+    "backfill in lifts after the wall has strength, not the same day against green concrete",
+    "a drain board or gravel chimney and a pipe that actually daylights"
+  ],
+  "concrete retaining wall blocks": [
+    "block walls with the first course above grade so the whole wall slides",
+    "the right block for the height: gravity versus reinforced",
+    "filter fabric so soil does not wash into the drainage stone",
+    "curves, corners, and caps detailed so the wall ends cleanly"
+  ],
+  "concrete slab cost per sq ft": [
+    "comparing a 4-inch driveway price to a thickened house slab",
+    "access that forces a pump instead of a chute",
+    "reinforcement type: mesh, rebar, or fiber, and why the engineer picked it",
+    "control joint spacing included in the price so you are not buying saw cuts later"
+  ],
+  "concrete sq ft cost": [
+    "averages from another state that ignore Florida sand, humidity, and termite pretreatment",
+    "small pads priced like large ones, when mobilization is most of the cost",
+    "finish grade and hauling excess soil",
+    "sealer and joints as part of the square-foot scope or as extras"
+  ],
+  "concrete wall blocks": [
+    "structural block and garden block treated as the same product",
+    "vertical bars at the spacing the engineer set, grouted solid",
+    "control joints and joint reinforcement in long runs",
+    "a leveled footing so the wall does not stair-step visually or structurally"
+  ],
+  "cost of pouring concrete slab": [
+    "the pour price separated from forming, steel, and base work that still have to happen",
+    "short loads and overtime when the yard measurement was light",
+    "cure and saw-cut timing the morning after",
+    "who protects the fresh slab from rain and foot traffic"
+  ],
+  "footing slab": [
+    "a footing and slab system with the steel in the wrong layer",
+    "monolithic versus stem-wall, picked for the soil and the finish floor height",
+    "plumbing sleeves and electrical conduits in before the pour",
+    "the turned-down edge depth actually formed, not just drawn"
+  ],
+  "interlocking concrete block": [
+    "interlocking block set on sand with no compacted base",
+    "edge restraint so the field does not spread",
+    "polymeric sand versus a mortar joint, and where each belongs",
+    "drainage under the base so the wall or patio does not pump fines"
+  ],
+  "interlocking retaining wall blocks": [
+    "a wall taller than the block system allows without geogrid",
+    "buried base course and a level gravel footing",
+    "surcharge from a driveway or slope above the wall",
+    "drain rock and pipe, with the outlet visible"
+  ],
+  "landscaping and retaining walls": [
+    "landscape crews building walls that need an engineered design",
+    "how the wall, the grade, and the planting bed share drainage",
+    "caps, steps, and lighting conduits planned before the base goes in",
+    "a wall that holds the soil and still leaves a flat usable yard"
+  ],
+  "large retaining wall blocks": [
+    "big blocks set with equipment but on a soft base",
+    "lifting, batter, and grid connection specific to that block",
+    "global stability on a tall wall, not just the face looking straight",
+    "fence or guard posts integrated instead of bolted on later"
+  ],
+  "mechanically stabilized earth wall": [
+    "an MSE wall attempted with landscape grid and no design",
+    "reinforcement length, spacing, and facing connection from the engineer",
+    "select backfill compacted in lifts, tested, not dumped",
+    "facing alignment and drainage at the toe"
+  ],
+  "monolithic concrete slab": [
+    "the turned-down edge formed too shallow for the wall load",
+    "one continuous pour so the footing and slab are not cold-jointed",
+    "vapor barrier, chairs, and termite treatment in the monolithic scope",
+    "plumbing groundwork tested before concrete covers it forever"
+  ],
+  "monolithic slab": [
+    "a monolithic slab chosen on fill that should have been a stem wall or piers",
+    "edge thickness, slab thickness, and steel shown on the quote",
+    "rain protection during the pour and a real cure after",
+    "saw cuts or tooled joints the next day at the spacing that fits the thickness"
+  ],
+  "price of concrete per sq ft": [
+    "ready-mix price per yard confused with the installed price per square foot",
+    "waste, pump, and short-load fees",
+    "4-inch versus 6-inch thickness, which is not a small material bump",
+    "the installed price covering forms, base, place, finish, and joints"
+  ],
+  "retaining wall blocks": [
+    "the cheapest block from a home center with no base design",
+    "wall height measured from the buried course, not the visible face",
+    "caps glued and edges restrained",
+    "a drain that is photographed before backfill so you know it is there"
+  ],
+  "retaining wall company": [
+    "a company that only does decorative walls bidding a structural one",
+    "engineering, permits, and who pulls them",
+    "access for equipment without destroying the rest of the yard",
+    "a warranty that says what happens if the wall leans"
+  ],
+  "retaining wall contractors": [
+    "contractors who guess grid length",
+    "license and insurance for structural masonry or concrete",
+    "neighboring property lines and fences that the wall cannot encroach on",
+    "compaction records or at least a lift sequence you can watch"
+  ],
+  "slab cost per sq ft": [
+    "square-foot pricing that collapses on a 200-square-foot pad",
+    "broken access, tree roots, and irrigation repairs",
+    "fiber versus rebar and the finish you actually want",
+    "a site-measured price after the walk, not a text-message guess"
+  ],
+  "stem wall footing": [
+    "stem walls poured on a footer that was never keyed or doweled",
+    "stem height set for the finish floor and the exterior grade",
+    "waterproofing, parging, and termite details on the stem",
+    "anchor bolts or straps at the spacing the framer needs"
+  ],
+  "walls concrete": [
+    "walls poured with leaky forms and no vibration plan",
+    "reveals, rustications, and tie layout on exposed walls",
+    "pour lifts so the form pressure stays inside what the bracing can hold",
+    "curing and patching so the face is acceptable, not just structurally there"
+  ]
+}
