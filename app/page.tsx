@@ -184,11 +184,11 @@ export default function HomePage() {
           <div className="container mx-auto px-4 relative z-50">
             <div className="max-w-4xl mx-auto text-center text-white">
               <h1
-                className="text-5xl md:text-6xl font-bold text-white mb-6"
-                style={{ textShadow: '0 6px 18px rgba(0,0,0,0.6)', color: 'white' }}
+                className="text-5xl md:text-6xl font-bold mb-6"
+                style={{ textShadow: '0 6px 18px rgba(0,0,0,0.6)', color: '#dc2626' }}
               >
                 Florida Concrete Contractor {' '}
-                <span style={{ color: '#f5f5f5' }}>
+                <span style={{ color: '#dc2626' }}>
                   — Commercial & Residential
                 </span>
               </h1>
