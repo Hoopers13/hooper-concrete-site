@@ -2,6 +2,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
+import { asset } from "@/lib/media"
 
 export const metadata = {
   title: "Hooper & Sons | Florida Concrete Contractor",
@@ -15,7 +16,7 @@ export const metadata = {
     siteName: "Hooper & Sons",
     images: [
       {
-        url: "/retail-construction.png",
+        url: asset("/retail-construction.png"),
         width: 1200,
         height: 630,
         alt: "Retail Construction by Hooper & Sons",
@@ -28,7 +29,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Hooper & Sons | Florida Concrete Contractor",
     description: "Florida concrete contractor with 20+ years experience. Licensed & insured.",
-    images: ["/retail-construction.png"],
+    images: [asset("/retail-construction.png")],
   },
   alternates: {
   canonical: "https://www.hooperandsonsconcrete.com",
@@ -170,8 +171,8 @@ export default function HomePage() {
           {/* Background video */}
           <video
             className="absolute inset-0 w-full h-full object-cover"
-            src="/videos/hero%20header%20video%20of%20warehouse%20concrete%20job.mp4"
-            poster="/modern-warehouse-tilt-up.webp"
+            src={asset("/videos/hero%20header%20video%20of%20warehouse%20concrete%20job.mp4")}
+            poster={asset("/modern-warehouse-tilt-up.webp")}
             autoPlay
             muted
             loop

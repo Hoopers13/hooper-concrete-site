@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { asset } from "@/lib/media"
 
 export const metadata: Metadata = {
   title: "Project Gallery",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
     url: "https://www.hooperandsonsconcrete.com/gallery",
     images: [
       {
-        url: "/modern-warehouse-tilt-up.png",
+        url: asset("/modern-warehouse-tilt-up.png"),
         width: 1200,
         height: 630,
         alt: "Hooper & Sons Concrete Construction Projects",
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     title: "Project Gallery | Hooper & Sons Concrete",
     description:
       "Concrete construction portfolio: tilt-up buildings, driveways, foundations.",
-    images: ["/modern-warehouse-tilt-up.png"],
+    images: [asset("/modern-warehouse-tilt-up.png")],
   },
   alternates: {
     canonical: "https://www.hooperandsonsconcrete.com/gallery",

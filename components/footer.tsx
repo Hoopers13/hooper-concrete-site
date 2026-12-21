@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { asset } from "@/lib/media"
 
 export function Footer() {
   return (
@@ -9,7 +10,7 @@ export function Footer() {
               <div className="flex items-center justify-center mb-4">
                 <div className="flex items-center">
                   <img
-                      src="/Hooper-and-Sons-Concrete-01.png"
+                      src={asset("/Hooper-and-Sons-Concrete-01.png")}
                       alt="Hooper & Sons logo"
                       className="w-[144px] md:w-[200px] lg:w-[300px] h-auto object-contain aspect-[3/1]"
                     />

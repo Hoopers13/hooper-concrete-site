@@ -6,6 +6,7 @@ import { Footer } from "@/components/footer"
 import { RESIDENTIAL_SERVICES, RESIDENTIAL_CITIES } from "@/lib/data/florida-data"
 import { getKeywordString } from "@/lib/data/keyword-helpers"
 import { drawFaqs, drawBenefits, type SlotContext } from "@/lib/seo/pseo-engine"
+import { asset } from "@/lib/media"
 
 const SITE = "https://www.hooperandsonsconcrete.com"
 
@@ -33,11 +34,11 @@ export async function generateMetadata({
       title,
       description,
       url: `${SITE}/residential-locations/${service.id}`,
-      images: [{ url: "/retail-construction.png", width: 1200, height: 630, alt: `${service.name} by Hooper & Sons` }],
+      images: [{ url: asset("/retail-construction.png"), width: 1200, height: 630, alt: `${service.name} by Hooper & Sons` }],
       type: "website",
       locale: "en_US",
     },
-    twitter: { card: "summary_large_image", title, description, images: ["/retail-construction.png"] },
+    twitter: { card: "summary_large_image", title, description, images: [asset("/retail-construction.png")] },
     robots: { index: true, follow: true },
   }
 }

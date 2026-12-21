@@ -7,6 +7,7 @@ import { COMMERCIAL_SERVICES } from "@/lib/data/florida-data"
 import { KEEP_COMMERCIAL_HUBS } from "@/lib/seo/indexable-services"
 import { PRIORITY_ARTICLES } from "@/lib/content/priority-articles"
 import { PriorityArticleView } from "@/components/priority-article"
+import { asset } from "@/lib/media"
 
 const SITE = "https://www.hooperandsonsconcrete.com"
 
@@ -35,11 +36,11 @@ export async function generateMetadata({
       title,
       description,
       url: `${SITE}/commercial-locations/${service.id}`,
-      images: [{ url: "/retail-construction.png", width: 1200, height: 630, alt: `${service.name} by Hooper & Sons` }],
+      images: [{ url: asset("/retail-construction.png"), width: 1200, height: 630, alt: `${service.name} by Hooper & Sons` }],
       type: "website",
       locale: "en_US",
     },
-    twitter: { card: "summary_large_image", title, description, images: ["/retail-construction.png"] },
+    twitter: { card: "summary_large_image", title, description, images: [asset("/retail-construction.png")] },
     robots: { index: true, follow: true },
   }
 }

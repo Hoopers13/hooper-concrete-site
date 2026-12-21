@@ -6,6 +6,7 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { useRef, useState } from "react"
+import { asset } from "@/lib/media"
 
 export default function ContactPage() {
   const mountedAt = useRef(Date.now())
@@ -81,8 +82,8 @@ export default function ContactPage() {
         <section className="relative overflow-hidden py-20">
           <video
             className="absolute inset-0 w-full h-full object-cover"
-            src="/videos/hero%20header%20large%20concrete%20job%20on%20building.mp4"
-            poster="/concrete-contact-form.png"
+            src={asset("/videos/hero%20header%20large%20concrete%20job%20on%20building.mp4")}
+            poster={asset("/concrete-contact-form.png")}
             autoPlay
             muted
             loop

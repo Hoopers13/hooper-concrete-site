@@ -8,6 +8,7 @@ import "@fontsource/dm-sans/700.css"
 import "./globals.css"
 import { CookieConsent } from "@/components/cookie-consent"
 import { AnalyticsEvents } from "@/components/analytics-events"
+import { asset } from "@/lib/media"
 
 export const metadata: Metadata = {
   title: {
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
       "Florida concrete contractor: commercial & residential. Licensed & insured, 20+ years experience.",
     images: [
       {
-        url: "/retail-construction.png",
+        url: asset("/retail-construction.png"),
         width: 1200,
         height: 630,
         alt: "Retail Construction by Hooper & Sons",
@@ -65,7 +66,7 @@ export const metadata: Metadata = {
     title: "Hooper & Sons | Florida Concrete Contractor",
     description:
       "Florida concrete contractor: commercial & residential. Licensed & insured.",
-    images: ["/retail-construction.png"],
+    images: [asset("/retail-construction.png")],
     creator: "@hooperandsons",
   },
   robots: {

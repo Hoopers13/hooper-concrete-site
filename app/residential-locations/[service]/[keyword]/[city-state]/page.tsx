@@ -17,6 +17,7 @@ import { CityLocalInsights } from "@/components/city-local-insights"
 import { KeywordChallengesSection } from "@/components/keyword-challenges-section"
 import { buildPseoContext } from "@/lib/seo/build-pseo-context"
 import { resolveKeywordContent } from "@/lib/seo/resolve-keyword-content"
+import { asset } from "@/lib/media"
 
 export const revalidate = 86400
 
@@ -62,7 +63,7 @@ export async function generateMetadata({
       description,
       images: [
         {
-          url: "/retail-construction.png",
+          url: asset("/retail-construction.png"),
           width: 1200,
           height: 630,
           alt: `Residential ${keyword} in ${cityName}, ${state} by Hooper & Sons`,
@@ -76,7 +77,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/retail-construction.png"],
+      images: [asset("/retail-construction.png")],
     },
     alternates: {
       canonical: `https://www.hooperandsonsconcrete.com/residential-locations/${service.id}/${params.keyword}/${params["city-state"]}`,

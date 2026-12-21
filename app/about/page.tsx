@@ -2,6 +2,7 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { asset } from "@/lib/media"
 
 export const metadata = {
   title: "About Us",
@@ -14,7 +15,7 @@ export const metadata = {
     url: "https://www.hooperandsonsconcrete.com/about",
     images: [
       {
-        url: "/retail-construction.png",
+        url: asset("/retail-construction.png"),
         width: 1200,
         height: 630,
         alt: "Retail Construction by Hooper & Sons",
@@ -26,7 +27,7 @@ export const metadata = {
     title: "About Hooper & Sons - Florida Concrete Company",
     description:
       "Family-owned Florida concrete company with 20+ years experience.",
-    images: ["/retail-construction.png"],
+    images: [asset("/retail-construction.png")],
   },
   alternates: {
   canonical: "https://www.hooperandsonsconcrete.com/about",
@@ -212,7 +213,7 @@ export default function AboutPage() {
                 </div>
                 <div className="bg-gradient-to-br from-primary/10 to-secondary/5 rounded-lg p-8 h-96 flex items-center justify-center">
                   <img
-                    src="/family-concrete-team.png"
+                    src={asset("/family-concrete-team.png")}
                     alt="Hooper & Sons Team"
                     className="w-full h-full object-cover rounded-lg"
                   />

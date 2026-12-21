@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "node scripts/upload-blob.mjs lib/media.generated.ts && next build",
+    "start": "next start",
+    "media": "node scripts/upload-blob.mjs lib/media.generated.ts"
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.3.1",
@@ -37,6 +38,7 @@
     "@radix-ui/react-toggle": "1.1.1",
     "@radix-ui/react-toggle-group": "1.1.1",
     "@radix-ui/react-tooltip": "1.1.6",
+    "@vercel/blob": "^3.0.1",
     "autoprefixer": "^10.4.20",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",

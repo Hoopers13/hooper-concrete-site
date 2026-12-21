@@ -9,6 +9,7 @@ import Slider from "react-slick"
 import "slick-carousel/slick/slick.css"
 import "slick-carousel/slick/slick-theme.css"
 import Modal from "react-modal"
+import { asset } from "@/lib/media"
 
 export default function GalleryPage() {
   const [galleryImages, setGalleryImages] = useState<string[]>([])
@@ -66,35 +67,35 @@ export default function GalleryPage() {
   /** Jobsite pictures from client email — files in `public/new/` */
   const recentGalleryImages = Array.from({ length: 16 }, (_, i) => i + 1)
     .filter((n) => n !== 13)
-    .map((n) => `/new/hooper-concrete-gallery-${String(n).padStart(2, "0")}.jpeg`)
+    .map((n) => asset(`/new/hooper-concrete-gallery-${String(n).padStart(2, "0")}.jpeg`))
 
   const images = [
-    "/General Aarya/IMG_2349.jpg",
-    "/General Aarya/IMG_2363.jpg",
-    "/General Aarya/IMG_2377.jpg",
-    "/General Aarya/IMG_2439.jpg",
-    "/General Aarya/IMG_2472.jpg",
-    "/General Aarya/IMG_2490.jpg",
-    "/General Aarya/IMG_2491.jpg",
-    "/General Aarya/IMG_2700.jpg",
-    "/General Aarya/IMG_2792.jpg",
-    "/General Aarya/thumbnail_IMG_2089.jpg",
-    "/General Aarya/thumbnail_IMG_2090.jpg",
-    "/General Aarya/thumbnail_IMG_2091.jpg",
-    "/General Aarya/thumbnail_IMG_2092.jpg",
-    "/General Aarya/thumbnail_IMG_2093.jpg",
-    "/General Aarya/thumbnail_IMG_2094.jpg",
-    "/General Aarya/thumbnail_IMG_2095.jpg",
-    "/General Aarya/thumbnail_IMG_2096.jpg",
-    "/General Aarya/thumbnail_IMG_2114.jpg",
-    "/General Aarya/thumbnail_IMG_2115.jpg",
-    "/General Aarya/thumbnail_IMG_2162.jpg",
-    "/General Aarya/thumbnail_IMG_2165.jpg",
-    "/General Aarya/thumbnail_IMG_2167.jpg",
-    "/General Aarya/thumbnail_IMG_2174.jpg",
-    "/General Aarya/thumbnail_IMG_2183.jpg",
-    "/General Aarya/thumbnail_IMG_2186.jpg",
-    "/General Aarya/thumbnail_IMG_2191.jpg",
+    asset("/General Aarya/IMG_2349.jpg"),
+    asset("/General Aarya/IMG_2363.jpg"),
+    asset("/General Aarya/IMG_2377.jpg"),
+    asset("/General Aarya/IMG_2439.jpg"),
+    asset("/General Aarya/IMG_2472.jpg"),
+    asset("/General Aarya/IMG_2490.jpg"),
+    asset("/General Aarya/IMG_2491.jpg"),
+    asset("/General Aarya/IMG_2700.jpg"),
+    asset("/General Aarya/IMG_2792.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2089.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2090.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2091.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2092.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2093.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2094.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2095.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2096.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2114.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2115.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2162.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2165.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2167.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2174.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2183.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2186.jpg"),
+    asset("/General Aarya/thumbnail_IMG_2191.jpg"),
   ].map((image) => ({
     src: image,
     style: { margin: '10px' },
@@ -211,7 +212,7 @@ export default function GalleryPage() {
             }}
           >
             <Slider {...settings}>
-              {["/General Marina Club Bay/IMG_4308.jpg", "/General Marina Club Bay/IMG_4309.jpg", "/General Marina Club Bay/IMG_4310.jpg", "/General Marina Club Bay/IMG_4311.jpg", "/General Marina Club Bay/IMG_4312.jpg"].map((image, index) => (
+              {[asset("/General Marina Club Bay/IMG_4308.jpg"), asset("/General Marina Club Bay/IMG_4309.jpg"), asset("/General Marina Club Bay/IMG_4310.jpg"), asset("/General Marina Club Bay/IMG_4311.jpg"), asset("/General Marina Club Bay/IMG_4312.jpg")].map((image, index) => (
                 <div key={index} style={{ padding: "10px" }}>
                   <img
                     src={image}
@@ -249,7 +250,7 @@ export default function GalleryPage() {
             }}
           >
             <Slider {...settings}>
-              {["/Podium - Aarya/thumbnail_IMG_1901.jpg", "/Podium - Aarya/thumbnail_IMG_1909.jpg", "/Podium - Aarya/thumbnail_IMG_1910.jpg", "/Podium - Aarya/thumbnail_IMG_1997.jpg", "/Podium - Aarya/thumbnail_IMG_1998.jpg", "/Podium - Aarya/thumbnail_IMG_2514.jpg", "/Podium - Aarya/thumbnail_IMG_2515.jpg", "/Podium - Aarya/thumbnail_IMG_2523.jpg", "/Podium - Aarya/thumbnail_IMG_2541.jpg", "/Podium - Aarya/thumbnail_IMG_2579.jpg"].map((image, index) => (
+              {[asset("/Podium - Aarya/thumbnail_IMG_1901.jpg"), asset("/Podium - Aarya/thumbnail_IMG_1909.jpg"), asset("/Podium - Aarya/thumbnail_IMG_1910.jpg"), asset("/Podium - Aarya/thumbnail_IMG_1997.jpg"), asset("/Podium - Aarya/thumbnail_IMG_1998.jpg"), asset("/Podium - Aarya/thumbnail_IMG_2514.jpg"), asset("/Podium - Aarya/thumbnail_IMG_2515.jpg"), asset("/Podium - Aarya/thumbnail_IMG_2523.jpg"), asset("/Podium - Aarya/thumbnail_IMG_2541.jpg"), asset("/Podium - Aarya/thumbnail_IMG_2579.jpg")].map((image, index) => (
                 <div key={index} style={{ padding: "10px" }}>
                   <img
                     src={image}
@@ -322,7 +323,7 @@ export default function GalleryPage() {
               <div className="bg-card border border-border rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
                 <div className="h-64 bg-gradient-to-br from-secondary/20 to-primary/10 flex items-center justify-center">
                   <img
-                    src="/stamped-concrete-driveway-home.png"
+                    src={asset("/stamped-concrete-driveway-home.png")}
                     alt="Stamped Concrete Driveway"
                     className="w-full h-full object-cover"
                   />
@@ -339,7 +340,7 @@ export default function GalleryPage() {
               <div className="bg-card border border-border rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
                 <div className="h-64 bg-gradient-to-br from-secondary/20 to-primary/10 flex items-center justify-center">
                   <img
-                    src="/pool-deck-concrete-patio-outdoor-living.png"
+                    src={asset("/pool-deck-concrete-patio-outdoor-living.png")}
                     alt="Pool Deck and Patio"
                     className="w-full h-full object-cover"
                   />
@@ -356,7 +357,7 @@ export default function GalleryPage() {
               <div className="bg-card border border-border rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
                 <div className="h-64 bg-gradient-to-br from-secondary/20 to-primary/10 flex items-center justify-center">
                   <img
-                    src="/residential-foundation-concrete.png"
+                    src={asset("/residential-foundation-concrete.png")}
                     alt="Residential Foundation"
                     className="w-full h-full object-cover"
                   />

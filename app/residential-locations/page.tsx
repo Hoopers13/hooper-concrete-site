@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { RESIDENTIAL_SERVICES, RESIDENTIAL_CITIES, type ResidentialService } from "@/lib/data/florida-data"
 import { getKeywordString } from "@/lib/data/keyword-helpers"
+import { asset } from "@/lib/media"
 
 export const metadata = {
   title: "Residential Service Areas in Florida",
@@ -18,7 +19,7 @@ export const metadata = {
     url: "https://www.hooperandsonsconcrete.com/residential-locations",
     images: [
       {
-        url: "/retail-construction.png",
+        url: asset("/retail-construction.png"),
         width: 1200,
         height: 630,
         alt: "Residential Concrete Services by Hooper & Sons",
@@ -29,7 +30,7 @@ export const metadata = {
     card: "summary_large_image" as const,
     title: "Residential Concrete Service Areas | Hooper & Sons",
     description: "Residential concrete contractors across Florida. Free estimates.",
-    images: ["/retail-construction.png"],
+    images: [asset("/retail-construction.png")],
   },
 }
 
@@ -156,7 +157,7 @@ export default async function ResidentialLocationsPage() {
     <section className="relative overflow-hidden py-20">
       <video
         className="absolute inset-0 w-full h-full object-cover"
-        src="/videos/hero header video of massive concrete slab job.mp4"
+        src={asset("/videos/hero header video of massive concrete slab job.mp4")}
         autoPlay
         muted
         loop

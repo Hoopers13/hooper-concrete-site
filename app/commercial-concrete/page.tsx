@@ -3,6 +3,7 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { SEO_PAGES } from "@/lib/content/seo-service-pages"
+import { asset } from "@/lib/media"
 export const metadata = {
   title: "Commercial Concrete Construction Florida",
   description:
@@ -14,7 +15,7 @@ export const metadata = {
     url: "https://www.hooperandsonsconcrete.com/commercial-concrete",
     images: [
       {
-        url: "/retail-construction.png",
+        url: asset("/retail-construction.png"),
         width: 1200,
         height: 630,
         alt: "Retail Construction by Hooper & Sons",
@@ -26,7 +27,7 @@ export const metadata = {
     title: "Commercial Concrete Construction Florida | Hooper & Sons",
     description:
       "Expert commercial concrete construction in Florida. Specializing in tilt-up buildings, foundations, industrial flooring.",
-  images: ["/retail-construction.png"],
+  images: [asset("/retail-construction.png")],
   },
   alternates: {
   canonical: "https://www.hooperandsonsconcrete.com/commercial-concrete",
@@ -169,8 +170,8 @@ export default function CommercialConcretePage() {
         <section className="relative overflow-hidden py-20">
           <video
             className="absolute inset-0 w-full h-full object-cover"
-            src="/videos/hero%20header%20large%20concrete%20job.mp4"
-            poster="/modern-warehouse-tilt-up.png"
+            src={asset("/videos/hero%20header%20large%20concrete%20job.mp4")}
+            poster={asset("/modern-warehouse-tilt-up.png")}
             autoPlay
             muted
             loop

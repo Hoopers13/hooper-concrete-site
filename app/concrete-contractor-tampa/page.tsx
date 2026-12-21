@@ -4,6 +4,7 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { PriorityArticleView } from "@/components/priority-article"
 import { TAMPA_ARTICLE } from "@/lib/content/priority-articles"
+import { asset } from "@/lib/media"
 
 const SITE = "https://www.hooperandsonsconcrete.com"
 const PATH = "/concrete-contractor-tampa"
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     title: TAMPA_ARTICLE.title,
     description: TAMPA_ARTICLE.description,
     url: `${SITE}${PATH}`,
-    images: [{ url: "/retail-construction.png", width: 1200, height: 630, alt: "Concrete contractor in Tampa by Hooper & Sons" }],
+    images: [{ url: asset("/retail-construction.png"), width: 1200, height: 630, alt: "Concrete contractor in Tampa by Hooper & Sons" }],
     type: "website",
     locale: "en_US",
   },

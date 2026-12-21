@@ -2,6 +2,7 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { asset } from "@/lib/media"
 
 export const metadata = {
   title: "Why Clients Choose Us",
@@ -15,7 +16,7 @@ export const metadata = {
     siteName: "Hooper & Sons",
     images: [
       {
-        url: "/retail-construction.png",
+        url: asset("/retail-construction.png"),
         width: 1200,
         height: 630,
         alt: "Retail Construction by Hooper & Sons",
@@ -29,7 +30,7 @@ export const metadata = {
     title: "Why Clients Choose Hooper & Sons",
     description:
       "Explore our concrete services, project approach, and ways to share feedback.",
-    images: ["/retail-construction.png"],
+    images: [asset("/retail-construction.png")],
     creator: "@hooperandsons",
   },
   alternates: {

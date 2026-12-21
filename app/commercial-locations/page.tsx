@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { COMMERCIAL_SERVICES, COMMERCIAL_CITIES } from "@/lib/data/florida-data"
 import { getKeywordString } from "@/lib/data/keyword-helpers"
+import { asset } from "@/lib/media"
 
 export const metadata = {
   title: "Commercial Service Areas in Florida",
@@ -18,7 +19,7 @@ export const metadata = {
     url: "https://www.hooperandsonsconcrete.com/commercial-locations",
     images: [
       {
-        url: "/retail-construction.png",
+        url: asset("/retail-construction.png"),
         width: 1200,
         height: 630,
         alt: "Commercial Concrete Services by Hooper & Sons",
@@ -29,7 +30,7 @@ export const metadata = {
     card: "summary_large_image" as const,
     title: "Commercial Concrete Service Areas | Hooper & Sons",
     description: "Commercial concrete construction throughout Florida. Free quotes.",
-    images: ["/retail-construction.png"],
+    images: [asset("/retail-construction.png")],
   },
 }
 
@@ -115,7 +116,7 @@ export default async function CommercialLocationsPage() {
           {/* Background video */}
           <video
             className="absolute inset-0 w-full h-full object-cover"
-            src="/videos/hero header video of massive concrete slab job.mp4"
+            src={asset("/videos/hero header video of massive concrete slab job.mp4")}
             autoPlay
             muted
             loop

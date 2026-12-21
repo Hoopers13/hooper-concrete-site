@@ -4,6 +4,7 @@ import Link from "next/link"
 import { useState, useEffect, type ReactNode } from "react"
 import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
+import { asset } from "@/lib/media"
 
 /* Inline icons (lucide "truck" / "arrow-up-right" paths) so the cross-site link
    costs no extra bundle weight. */
@@ -83,7 +84,7 @@ export function Navigation() {
                 <Link href="/" className="flex items-center pr-4">
                 <div className="flex items-center">
                               <img
-                                src="/Hooper-and-Sons-Concrete-01.png"
+                                src={asset("/Hooper-and-Sons-Concrete-01.png")}
                                 alt="Hooper & Sons logo"
                                 className="w-[144px] md:w-[200px] lg:w-[300px] h-auto object-contain aspect-[3/1]"
                               />
